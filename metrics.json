@@ -1,0 +1,10 @@
+{
+    "random_forest": {
+        "name": "Random Forest",
+        "accuracy": 87.44
+    },
+    "logistic_regression": {
+        "name": "Logistic Regression",
+        "accuracy": 80.26
+    }
+}
